@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfólio | Silvio Zbitkowski</title>
+    <!-- Importação da folha de estilos CSS3 pura -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <!-- Cabeçalho fixo com menu de navegação por âncoras e botão de tema -->
+    <header class="topo">
+        <div class="container nav-container">
+            <a href="#sobre" class="logo">Silvio Zbitkowski</a>
+
+            <!-- Botão de menu para dispositivos móveis -->
+            <button id="btn-menu" class="btn-menu" aria-label="Abrir menu">
+                ☰
+            </button>
+
+            <!-- Menu principal visível com as 4 seções obrigatórias -->
+            <nav id="menu-principal" class="menu">
+                <ul>
+                    <li><a href="#sobre">Sobre mim</a></li>
+                    <li><a href="#formacao">Formação</a></li>
+                    <li><a href="#portfolio">Portfólio</a></li>
+                    <li><a href="#contato">Contato</a></li>
+                </ul>
+            </nav>
+
+            <!-- Botão para alternar entre tema claro e escuro via JavaScript -->
+            <button id="btn-tema" class="btn-tema" aria-label="Alternar tema claro e escuro">
+                🌙 Tema Escuro
+            </button>
+        </div>
+    </header>
+
+    <!-- Conteúdo principal da página -->
+    <main>
+        <!-- SEÇÃO 1: SOBRE MIM -->
+        <section id="sobre" class="secao">
+            <div class="container">
+                <h1>Sobre Mim</h1>
+                <div class="card destaque-sobre">
+                    <h2>Silvio Zbitkowski</h2>
+                    <p class="subtitulo">Gerente de Operações em Telecomunicações | Entusiasta de Dados, BI e IA</p>
+                    <p>
+                        Olá! Tenho 43 anos, sou natural/residente de União da Vitória - PR, casado e pai de dois filhos.
+                        Atualmente atuo como gerente de operações em uma empresa de telecomunicações, onde lido diariamente
+                        com desafios operacionais e tomada de decisões.
+                    </p>
+                    <p>
+                        Tenho grande interesse pela área de dados e, por isso, busquei esta formação para me aprofundar
+                        em <strong>Business Intelligence (BI)</strong> e <strong>Inteligência Artificial (IA)</strong>.
+                    </p>
+                    <h3>Hobbies e Interesses</h3>
+                    <ul class="lista-tags">
+                        <li>🎣 Pescaria</li>
+                        <li>🚴 Ciclismo (Pedalar)</li>
+                        <li>🌳 Atividades ao ar livre</li>
+                        <li>📊 Análise de Dados e BI</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- SEÇÃO 2: FORMAÇÃO -->
+        <section id="formacao" class="secao secao-alternada">
+            <div class="container">
+                <h1>Formação</h1>
+                <div class="grid-cards">
+                    <article class="card">
+                        <h2>Formação Acadêmica</h2>
+                        <p><strong>Ensino Superior (em andamento)</strong></p>
+                        <p>UNINTER – Foco em Dados, BI e Inteligência Artificial.</p>
+                        <hr>
+                        <p><strong>Ensino Médio Completo</strong></p>
+                        <p>Formação básica concluída.</p>
+                    </article>
+
+                    <article class="card">
+                        <h2>Cursos Complementares</h2>
+                        <ul class="lista-simples">
+                            <li>Cursos na área de Tecnologia da Informação, com foco principal em <strong>Redes de Computadores</strong>.</li>
+                            <li>Cursos voltados para <strong>Gestão e Liderança de Operações</strong>.</li>
+                        </ul>
+                    </article>
+
+                    <article class="card">
+                        <h2>Idiomas</h2>
+                        <ul class="lista-simples">
+                            <li><strong>Português:</strong> Nativo</li>
+                            <li><strong>Inglês:</strong> Básico (leitura e compreensão técnica)</li>
+                        </ul>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- SEÇÃO 3: PORTFÓLIO -->
+        <section id="portfolio" class="secao">
+            <div class="container">
+                <h1>Portfólio</h1>
+                <p class="descricao-secao">
+                    Abaixo está destacado um dos projetos desenvolvidos durante minha jornada acadêmica:
+                </p>
+
+                <div class="grid-cards">
+                    <article class="card card-projeto">
+                        <span class="badge">Atividades Extensionistas</span>
+                        <h2>Dashboard para Administração Municipal</h2>
+                        <p>
+                            Projeto desenvolvido no âmbito das Atividades Extensionistas, focado na criação de um
+                            <strong>Dashboard interativo</strong> para auxiliar na gestão e visualização de informações
+                            estratégicas da administração do município.
+                        </p>
+                        <p><strong>Foco do projeto:</strong> Organização de dados, indicadores de gestão pública e apoio à tomada de decisão.</p>
+                        <button type="button" class="btn-primario btn-detalhes" data-projeto="dash-municipal">
+                            Ver detalhes do projeto
+                        </button>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- SEÇÃO 4: CONTATO -->
+        <section id="contato" class="secao secao-alternada">
+            <div class="container">
+                <h1>Contato</h1>
+                <p class="descricao-secao">
+                    Envie uma mensagem preenchendo o formulário abaixo:
+                </p>
+
+                <!-- Formulário com validação obrigatória em JavaScript -->
+                <form id="form-contato" class="card formulario" novalidate>
+                    <div class="campo-grupo">
+                        <label for="nome">Nome:</label>
+                        <input type="text" id="nome" name="nome" placeholder="Digite seu nome completo" required>
+                    </div>
+
+                    <div class="campo-grupo">
+                        <label for="email">E-mail:</label>
+                        <input type="email" id="email" name="email" placeholder="exemplo@dominio.com" required>
+                    </div>
+
+                    <div class="campo-grupo">
+                        <label for="mensagem">Mensagem:</label>
+                        <textarea id="mensagem" name="mensagem" rows="5" placeholder="Escreva sua mensagem aqui..." required></textarea>
+                    </div>
+
+                    <button type="submit" class="btn-primario">Enviar Mensagem</button>
+
+                    <!-- Área para exibir mensagens de erro ou confirmação -->
+                    <div id="feedback-form" class="feedback" role="alert" aria-live="polite"></div>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <!-- Rodapé -->
+    <footer class="rodape">
+        <div class="container">
+            <p>&copy; 2026 Silvio Zbitkowski — União da Vitória, PR. Desenvolvido em HTML5, CSS3 e JavaScript puros.</p>
+        </div>
+    </footer>
+
+    <!-- Modal simples para exibir detalhes do projeto do portfólio -->
+    <div id="modal-projeto" class="modal" aria-hidden="true">
+        <div class="modal-conteudo">
+            <button id="fechar-modal" class="fechar-modal" aria-label="Fechar janela">&times;</button>
+            <h2>Dashboard para Administração Municipal</h2>
+            <p>
+                <strong>Contexto:</strong> Trabalho desenvolvido nas Atividades Extensionistas.<br><br>
+                <strong>Objetivo:</strong> Transformar dados administrativos em indicadores visuais claros,
+                facilitando o acompanhamento de metas e a tomada de decisão na gestão do município.
+            </p>
+        </div>
+    </div>
+
+    <!-- Importação do script JavaScript puro -->
+    <script src="js/script.js"></script>
+</body>
+</html>
